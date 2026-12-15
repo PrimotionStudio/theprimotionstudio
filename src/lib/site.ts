@@ -39,9 +39,9 @@ export const PAGE_UPDATED = {
 } as const;
 
 export const SUMMARY = [
-  "I've been building websites since 2019, back when The Primotion Studio was just me and a laptop. Since then I've built websites and portal for universities, colleges, schools, businesses and non-profits. Some are simple sites. Others handle staff management tool, payments, classes and a busy userbase every day.",
-  "I also like owning the boring bits underneath. I set up and look after servers, and I've built private email and private video meeting setups for organisations that were tired of paying per person, every month, for tools they didn't control.",
-  "Right now I lead the software team at Kotlead Limited, where we build apps for clients, offline desktop apps and some AI tools. Before that I was CTO at Z1 Technologies. The email server I set up there paid for itself fast: it saved the company more than seven months of what they used to spend on email.",
+  "I've been building websites since 2019, back when The Primotion Studio was just me and a laptop. Since then I've built websites and portal for universities, colleges, schools, businesses and non-profits. Some are simple websites. Others handle staff management tool, payments, classes and a busy userbase every day.",
+  "I also like owning the boring bits underneath. I set up and look after servers, and I've setup private email and private video meeting setups for organisations that were tired of paying per person, every month, for tools they didn't control.",
+  "Right now I lead the software team at Kotlead Limited, where we build apps for clients, offline desktop apps and some AI tools. Before that I was CTO at Z1 Technologies. The email server I set up there paid for itself fast: it saved the company more than seven months of what they would have spent on emails.",
 ] as const;
 
 export const PRINCIPLES = [
