@@ -110,7 +110,7 @@ export const ABOUT_ME = [
   {
     key: "linux",
     title: "Linux",
-    body: "I use Linux btw, and I'm a proud of the Manjaro family.",
+    body: "I use Linux btw, and I'm a proud member of the Manjaro family.",
   },
 ] as const;
 
