@@ -248,7 +248,7 @@ export const EXPERIENCE = [
     ],
   },
   {
-    role: "Corps Member (NYSC)",
+    role: "Corp Member (NYSC)",
     org: "Command Science Secondary School, Akwa Ibom",
     period: "Aug 2025 – Jul 2026",
     current: false,
