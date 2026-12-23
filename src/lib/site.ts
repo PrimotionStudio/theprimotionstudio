@@ -156,7 +156,7 @@ export const PROJECTS = [
     kind: "Education",
     body: "Site for an education company that has helped over 10,000 Nigerian teachers with training, IELTS prep and study-abroad advice.",
     image: "/projects/vyvasfirst.png",
-    url: "https://vyvasfirst.vercel.app",
+    url: "https://vyvasfirst.com",
     linkLabel: "Visit site",
   },
   {
